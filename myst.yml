@@ -48,6 +48,7 @@ project:
     - title: Chapter 03
       children:
         - file: chapter_03/finite_element_construction_local.md
+        - file: chapter_03/finite_element_construction_global.md
         - file: chapter_03/finite_element_interpolation.md
         - file: chapter_03/finite_element_error_estimates.md
         - file: chapter_03/finite_element_add_mat.md
@@ -85,6 +86,8 @@ project:
           level: 1
         - file: chapter_03/finite_element_construction_local.md
           level: 0
+        - file: chapter_03/finite_element_construction_global.md
+          level: 1
         - file: chapter_03/finite_element_interpolation.md
           level: 1
         - file: chapter_03/finite_element_error_estimates.md
